@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.8.3` (2026-03-10)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-03
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,534 · **Forks**: 286 · **Open issues**: 255 · **Contributors**: 100
+- **Stars**: 3,533 · **Forks**: 286 · **Open issues**: 255 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 882 · **Open PRs**: 28 · **Closed issues**: 177 · **Open issues**: 78 · **Commits**: 895
+- **Releases**: 41 · **Merged PRs**: 885 · **Open PRs**: 26 · **Closed issues**: 177 · **Open issues**: 78 · **Commits**: 898
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 11 | 0 | 1 | 6 |
-| last60d | 2026-10-03 | 0 | 12 | 18 | 0 | 3 | 14 |
-| 90d | 2026-09-03 | 0 | 24 | 22 | 0 | 4 | 30 |
-| last180d | 2026-06-05 | 0 | 64 | 27 | 3 | 10 | 70 |
-| 360d | 2025-12-07 | 3 | 177 | 28 | 9 | 15 | 174 |
-| last720d | 2024-12-12 | 8 | 321 | 28 | 17 | 19 | 322 |
+| 30d | 2026-11-04 | 0 | 8 | 9 | 0 | 1 | 0 |
+| last60d | 2026-10-05 | 0 | 15 | 16 | 0 | 3 | 0 |
+| 90d | 2026-09-05 | 0 | 26 | 20 | 0 | 4 | 0 |
+| last180d | 2026-06-07 | 0 | 67 | 25 | 3 | 10 | 0 |
+| 360d | 2025-12-09 | 3 | 180 | 26 | 9 | 15 | 0 |
+| last720d | 2024-12-14 | 8 | 323 | 26 | 17 | 19 | 323 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:14:59Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:30:43Z._
