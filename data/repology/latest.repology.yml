@@ -240,6 +240,19 @@
     - antoinelabarussias@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kube-linter
+  visiblename: kube-linter
+  version: 0.8.3
+  origversion: null
+  status: newest
+  summary: Static analysis tool that checks Kubernetes YAML files and Helm charts
+  maintainers:
+    - moritz@stackrox.com
+    - stephan@stehessel.de
+    - antoinelabarussias@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kube-linter
   visiblename: kube-linter
@@ -272,17 +285,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: kube-linter
-  binname: kube-linter
-  visiblename: kube-linter
-  version: 0.8.3
-  origversion: 0.8.3-1
-  status: newest
-  summary: Static analysis tool that checks Kubernetes YAML files and Helm charts
-  licenses:
-    - Apache-2.0
 - repo: scoop
   subrepo: main
   binname: kube-linter
