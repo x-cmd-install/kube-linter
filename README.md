@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.8.3` (2026-03-10)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-13
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 3,530 · **Forks**: 288 · **Open issues**: 255 · **Contributors**: 100
+- **Stars**: 3,530 · **Forks**: 289 · **Open issues**: 255 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 885 · **Open PRs**: 28 · **Closed issues**: 177 · **Open issues**: 78 · **Commits**: 898
+- **Releases**: 41 · **Merged PRs**: 888 · **Open PRs**: 30 · **Closed issues**: 177 · **Open issues**: 78 · **Commits**: 901
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 5 | 7 | 0 | 0 | 7 |
-| last60d | 2026-10-13 | 0 | 15 | 17 | 0 | 3 | 17 |
-| 90d | 2026-09-13 | 0 | 23 | 22 | 0 | 3 | 30 |
-| last180d | 2026-06-15 | 0 | 64 | 27 | 2 | 8 | 70 |
-| 360d | 2025-12-17 | 3 | 167 | 28 | 8 | 15 | 167 |
-| last720d | 2024-12-22 | 8 | 322 | 28 | 17 | 19 | 322 |
+| 30d | 2026-11-13 | 0 | 8 | 9 | 0 | 0 | 7 |
+| last60d | 2026-10-14 | 0 | 17 | 19 | 0 | 3 | 19 |
+| 90d | 2026-09-14 | 0 | 26 | 24 | 0 | 3 | 27 |
+| last180d | 2026-06-16 | 0 | 67 | 29 | 2 | 8 | 71 |
+| 360d | 2025-12-18 | 2 | 169 | 30 | 8 | 15 | 166 |
+| last720d | 2024-12-23 | 8 | 325 | 30 | 17 | 19 | 325 |
 
 ## Release assets
 
@@ -88,6 +88,17 @@ Lowest-scoring checks:
 | [kube-linter_arm64.exe](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe) | 44.7 MiB | `other` |
 | [kube-linter_arm64.exe.sigstore.json](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe.sigstore.json) | 3.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/kube-linter). **14** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.3` | ✅ latest |
+| Homebrew | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kube-linter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-linter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +108,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:55:08Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:44:43Z._
