@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,530 · **Forks**: 290 · **Open issues**: 256 · **Contributors**: 100
+- **Stars**: 3,533 · **Forks**: 291 · **Open issues**: 256 · **Contributors**: 100
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 7 | 9 | 0 | 1 | 7 |
-| last60d | 2026-10-15 | 0 | 17 | 19 | 0 | 4 | 19 |
-| 90d | 2026-09-15 | 0 | 26 | 24 | 0 | 4 | 27 |
-| last180d | 2026-06-17 | 0 | 65 | 29 | 2 | 9 | 71 |
-| 360d | 2025-12-19 | 2 | 169 | 30 | 8 | 16 | 166 |
-| last720d | 2024-12-24 | 8 | 325 | 30 | 17 | 20 | 325 |
+| 30d | 2026-11-15 | 0 | 7 | 9 | 0 | 1 | 7 |
+| last60d | 2026-10-16 | 0 | 17 | 19 | 0 | 4 | 19 |
+| 90d | 2026-09-16 | 0 | 26 | 24 | 0 | 4 | 27 |
+| last180d | 2026-06-18 | 0 | 64 | 29 | 2 | 9 | 71 |
+| 360d | 2025-12-20 | 1 | 169 | 30 | 8 | 16 | 166 |
+| last720d | 2024-12-25 | 8 | 322 | 30 | 17 | 20 | 325 |
 
 ## Release assets
 
@@ -88,6 +88,17 @@ Lowest-scoring checks:
 | [kube-linter_arm64.exe](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe) | 44.7 MiB | `other` |
 | [kube-linter_arm64.exe.sigstore.json](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe.sigstore.json) | 3.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/kube-linter). **14** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.3` | ✅ latest |
+| Homebrew | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kube-linter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-linter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +108,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:27:47Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:46:44Z._
