@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 9 | 9 | 0 | 1 | 9 |
-| last60d | 2026-10-19 | 0 | 19 | 19 | 0 | 3 | 21 |
-| 90d | 2026-09-19 | 0 | 27 | 24 | 0 | 4 | 29 |
-| last180d | 2026-06-21 | 0 | 66 | 29 | 2 | 9 | 73 |
-| 360d | 2025-12-23 | 1 | 171 | 30 | 8 | 16 | 168 |
-| last720d | 2024-12-28 | 8 | 324 | 30 | 17 | 20 | 326 |
+| 30d | 2026-11-19 | 0 | 9 | 9 | 0 | 1 | 9 |
+| last60d | 2026-10-20 | 0 | 19 | 19 | 0 | 3 | 21 |
+| 90d | 2026-09-20 | 0 | 27 | 24 | 0 | 4 | 29 |
+| last180d | 2026-06-22 | 0 | 66 | 29 | 2 | 9 | 73 |
+| 360d | 2025-12-24 | 1 | 168 | 30 | 8 | 16 | 168 |
+| last720d | 2024-12-29 | 8 | 324 | 30 | 17 | 20 | 326 |
 
 ## Release assets
 
@@ -88,6 +88,17 @@ Lowest-scoring checks:
 | [kube-linter_arm64.exe](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe) | 44.7 MiB | `other` |
 | [kube-linter_arm64.exe.sigstore.json](https://github.com/stackrox/kube-linter/releases/download/v0.8.3/kube-linter_arm64.exe.sigstore.json) | 3.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/kube-linter). **14** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.3` | ✅ latest |
+| Homebrew | `0.8.3` | ✅ latest |
+| Nix unstable | `0.8.3` | ✅ latest |
+| openSUSE Tumbleweed | `0.8.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kube-linter lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-linter` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +108,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:32Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:23:08Z._
