@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,536 · **Forks**: 291 · **Open issues**: 256 · **Contributors**: 100
+- **Stars**: 3,539 · **Forks**: 291 · **Open issues**: 256 · **Contributors**: 100
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 9 | 8 | 0 | 1 | 8 |
-| last60d | 2026-10-21 | 0 | 17 | 19 | 0 | 3 | 20 |
-| 90d | 2026-09-21 | 0 | 27 | 22 | 0 | 4 | 25 |
-| last180d | 2026-06-23 | 0 | 65 | 29 | 2 | 9 | 71 |
-| 360d | 2025-12-25 | 1 | 168 | 30 | 8 | 16 | 168 |
-| last720d | 2024-12-30 | 8 | 324 | 30 | 17 | 20 | 326 |
+| 30d | 2026-11-21 | 0 | 9 | 7 | 0 | 1 | 8 |
+| last60d | 2026-10-22 | 0 | 17 | 17 | 0 | 3 | 20 |
+| 90d | 2026-09-22 | 0 | 27 | 21 | 0 | 4 | 25 |
+| last180d | 2026-06-24 | 0 | 63 | 29 | 2 | 9 | 71 |
+| 360d | 2025-12-26 | 1 | 168 | 30 | 8 | 16 | 168 |
+| last720d | 2024-12-31 | 8 | 324 | 30 | 17 | 20 | 326 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:13:09Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:55Z._
