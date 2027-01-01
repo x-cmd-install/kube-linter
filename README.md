@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 11 | 14 | 0 | 2 | 8 |
-| last60d | 2026-11-01 | 0 | 17 | 21 | 0 | 3 | 18 |
-| 90d | 2026-10-02 | 0 | 23 | 28 | 0 | 5 | 25 |
-| last180d | 2026-07-04 | 0 | 61 | 32 | 2 | 10 | 64 |
-| 360d | 2026-01-05 | 1 | 171 | 37 | 7 | 17 | 169 |
-| last720d | 2025-01-10 | 8 | 321 | 37 | 17 | 21 | 324 |
+| 30d | 2026-12-02 | 0 | 8 | 13 | 0 | 2 | 8 |
+| last60d | 2026-11-02 | 0 | 17 | 21 | 0 | 3 | 18 |
+| 90d | 2026-10-03 | 0 | 23 | 28 | 0 | 5 | 25 |
+| last180d | 2026-07-05 | 0 | 61 | 32 | 2 | 10 | 64 |
+| 360d | 2026-01-06 | 1 | 171 | 37 | 7 | 17 | 169 |
+| last720d | 2025-01-11 | 8 | 321 | 37 | 17 | 21 | 324 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for kube-linter lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:38:58Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:06:34Z._
